@@ -1,0 +1,376 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #111;
+    color: white;
+    padding: 10px 20px;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: gray;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+
+.search-input {
+    border: none;
+    background-color: transparent;
+    color: white;
+    margin-left: 10px;
+}
+
+.search-input:focus {
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: lightgray;
+}
+
+.limited-offer {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.limited-offer:hover {
+    text-decoration: underline;
+}
+
+.nav-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.menu-item {
+    margin-right: 50px;
+    font-size: 14px;
+    font-weight: 400;
+    color: lightgray;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.slider {
+    width: 100%;
+    background: url(./img/dark-brick-wall-background.jpg);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+    overflow: hidden;
+}
+
+.slider-wrapper {
+    display: flex;
+    width: 500vw;
+    transition: transform 0.6s ease-in-out;
+}
+
+.slider-item {
+    flex: 0 0 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+} 
+
+.slide-bg {
+    width: 750px;
+    height: 750px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.slider-title {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+    z-index: 1;
+}
+
+.slider-item img {
+    z-index: 1;
+}
+
+.slider-price {
+    position: absolute;
+    top: 10%;
+    left: 8%;
+    color: white;
+    font-size: 50px;
+    font-weight: 300;
+    text-align: center;
+    border: 1px solid gray;
+    z-index: 1;
+}
+
+.buy-btn {
+    position: absolute;
+    top: 40%;
+    right: 10%;
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    cursor: pointer;
+    border: 1px solid gray;
+    background-color: black;
+    z-index: 1;
+}
+
+.buy-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.slider-item:nth-child(1) .slide-bg {
+    background-color: #369e62;
+}
+
+.slider-item:nth-child(2) .slide-bg {
+    background-color: rebeccapurple;
+}
+
+.slider-item:nth-child(3) .slide-bg {
+    background-color: teal;
+}   
+
+.slider-item:nth-child(4) .slide-bg {
+    background-color: slateblue;
+}   
+
+.slider-item:nth-child(5) .slide-bg {
+    background-color: steelblue;
+}
+
+.slider-item:nth-child(1) .slider-price {
+    color: #369e62;
+}
+
+.slider-item:nth-child(2) .slider-price {
+    color: rebeccapurple;
+}   
+
+.slider-item:nth-child(3) .slider-price {
+    color: teal;
+}   
+
+.slider-item:nth-child(4) .slider-price {
+    color: slateblue;
+}   
+
+.slider-item:nth-child(5) .slider-price {
+    color: steelblue;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.feature-img {
+    width: 50px;
+    height: 50px;
+}
+
+.feature-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px;
+}
+
+.feature-desc {
+    color: gray;
+    width: 50%;
+    height: 100px;
+}
+
+/* PRODUCTS */
+
+.product {
+    height: 100vh;
+    background-color: whitesmoke;
+    padding: 50px;
+    position: relative;
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+.product-img {
+    width: 50%;
+}
+
+.product-details {
+    position: absolute;
+    top: 10%;
+    right: 0;
+    width: 40%;
+    padding: 50px;
+}
+
+.card-icons {
+    display: flex;
+}
+
+.card-icons img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.sm {
+    width: 30%;
+}
+
+.pay-btn {
+    position: absolute;
+    height: 40px;
+    width: 100%;
+    bottom: -40;
+    left: 0;
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    cursor: pointer;
+    flex-direction: column;
+    background-color: #369e62;
+    -webkit-box-shadow: 0px 0px 13px 2px rgba(0, 0, 0, 0.3);
+    box-shadow: 0px 0px 13px 2px rgba(0, 0, 0, 0.3);
+    border: none;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0px;
+}
+.product-title {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+.product-desc {
+    font-style: 24px;
+    font-weight: 500;
+    color: gray;
+    margin: 20px 0px;
+}
+
+.colors, .sizes {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.color {
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
+    background-color: black;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.color:last-child {
+    background-color: darkblue;
+}
+
+.size {
+    padding: 5px 20px;
+    border: 1px solid black;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.product-btn {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.product-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Payment */
+
+.payment {
+    width: 500px;
+    height: 700px;
+    background-color: whitesmoke;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    padding: 10px 50px;
+    /* display: none; */
+    flex-direction: column;
+    -webkit-box-shadow: 0px 0px 13px 2px rgba(0, 0, 0, 0.3);
+    box-shadow: 0px 0px 13px 2px rgba(0, 0, 0, 0.3);
+    /* overflow: hidden; */
+}
+
+.pay-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.pay-title {
+    font-size: 25px;
+    font-weight: 400;
+    color: darkgray;
+}
+
+.pay-form label {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 0px;
+}
+
+.pay-input {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: whitesmoke;
+    border-bottom: 1px solid gray;
+}
